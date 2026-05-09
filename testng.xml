@@ -1,0 +1,19 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Planory Appium Test Suite">
+
+    <test name="Planory Tests">
+        <classes>
+            <class name="org.appium.AppLaunchTest"/>
+            <class name="org.appium.AddExpenseTest"/>
+            <class name="org.appium.EditDeleteExpenseTest"/>
+            <class name="org.appium.BudgetRecommendationTest"/>
+            <class name="org.appium.ThemeSwitchTest"/>
+            <class name="org.appium.DataSyncTest"/>
+            <class name="org.appium.NotificationTest"/>
+            <class name="org.appium.ChartDisplayTest"/>
+            <class name="org.appium.ExportPdfTest"/>
+        </classes>
+    </test>
+
+</suite>
